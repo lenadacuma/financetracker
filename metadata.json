@@ -1,0 +1,6 @@
+{
+  "name": "bimoriee",
+  "description": "bimoriee — A kawaii offline-first personal finance diary and tracker in PHP with multi-profile local storage, budgets, savings jars, analytics, and backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

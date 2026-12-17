@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #F3EDFA;
+  --bg-surface: #FFFCFF;
+  --bg-subtle: #EAE0F6;
+  --border-hairline: rgba(81, 68, 102, 0.12);
+  --text-primary: #514466;
+  --text-secondary: #75658E;
+  --accent-lavender: #A58BCB;
+  --accent-pastel: #C8B6E8;
+  --accent-pink: #F7D9E8;
+  --semantic-success: #3E8E6E;
+  --semantic-success-bg: #E5F6EE;
+  --semantic-warn: #A87923;
+  --semantic-warn-bg: #FDF5DF;
+  --semantic-danger: #B84A62;
+  --semantic-danger-bg: #FCE9EE;
+}
+
+.dark {
+  --bg-canvas: #171320;
+  --bg-surface: #221C30;
+  --bg-subtle: #2C243D;
+  --border-hairline: rgba(200, 182, 232, 0.14);
+  --text-primary: #F5F0FC;
+  --text-secondary: #BEB2D4;
+  --accent-lavender: #C8B6E8;
+  --accent-pastel: #A58BCB;
+  --accent-pink: #F2BFD9;
+  --semantic-success: #7EDAB2;
+  --semantic-success-bg: rgba(126, 218, 178, 0.14);
+  --semantic-warn: #F4CE7C;
+  --semantic-warn-bg: rgba(244, 206, 124, 0.14);
+  --semantic-danger: #F28FA4;
+  --semantic-danger-bg: rgba(242, 143, 164, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-numeric {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .dark body {
+    letter-spacing: 0.01em;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(165, 139, 203, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(165, 139, 203, 0.6);
+}
+
+/* Smooth micro-interaction settling */
+.kawaii-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 24px -10px rgba(81, 68, 102, 0.1);
+}
+
+.dark .kawaii-card {
+  box-shadow: 0 8px 28px -12px rgba(0, 0, 0, 0.45);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

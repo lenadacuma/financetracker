@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "bimoriee — Kawaii Personal Finance Diary",
+  "short_name": "bimoriee",
+  "description": "A little space for your money, your goals, and your growth. Offline-first kawaii personal finance tracker in PHP.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#C8B6E8",
+  "background_color": "#F3EDFA",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
